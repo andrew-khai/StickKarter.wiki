@@ -76,6 +76,7 @@ Remove Like/Saved Project
 
 
 ## Future Features##
-* As a logged in user I want to be able to search for projects:
+* 5. As a logged in user I want to be able to search for projects:
    * based on category
    * or by name
+* 6. As a logged in user I want to be able to upload an image for my project banner
