@@ -56,6 +56,12 @@
    * Must still have error validations
 * After editing a reward I want to see the updated changed on the page
 
+## Like/Save a Project ##
+* As a logged in user and not an owner of the project, I want to be able to like/save a project to view later
+
+## Remove Like/Saved Project ##
+* As a logged in user and not an owner of the project, I want to be able to remove a liked/saved project
+
 ## Delete a Project ##
 * As a logged in user and creator of a project, I want to be able to delete a project of mine
 
@@ -63,6 +69,6 @@
 * As a logged in user and creator of a project, I want to be able to delete a reward on a project
 
 ## Future Features##
-* As a logged in user I want to be able to save/like a project that I am interested in
-   * I want to be able to view projects I've saved/liked
-   * I want to be able to also unlike/unsave a project
+* As a logged in user I want to be able to search for projects:
+   * based on category
+   * or by name
