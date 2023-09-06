@@ -5,6 +5,8 @@ Welcome to the StickKarter Features List!
 * Create a project `POST /projects/new`
 * Edit a project `PUT /projects/:projectId`
 * Delete a project `DELETE /projects/:projectId`
+#AWS
+* Also be able to upload a different image as a banner
 
 #Rewards
 * Get all rewards for a project `GET /rewards`
