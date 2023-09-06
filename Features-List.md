@@ -18,5 +18,6 @@ Welcome to the StickKarter Features List!
 * Delete a backing `Delete /backings/:backingId`
 
 #Saves
+* Get saved projects
 * Save a projects `POST /projects/:projectId/save`
 * Unsave a project `DELETE /projects/:projectId/save`
