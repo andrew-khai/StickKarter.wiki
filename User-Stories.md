@@ -23,15 +23,15 @@
   * While on any page I want to be able to logout
   * After logging out I want to be redirected to a landing page or home page
 
-## Projects ##
+## 1. Projects ##
 * As a site visitor or logged in user, I want to be able to see projects on the home page
 
-## Create a Project ##
+Create a Project
 * As a logged in user, I want to be able to create a project
 * If I make a mistake I want their to be error validations
 * After creating the post I want to be redirected to the post details page
 
-## Project Details ##
+Project Details
 * As a site visitor or logged in user, I want to be able to view a site's detail page:
    * I want to be able to see the amount funded
    * I want to be able to see number of backers
@@ -42,31 +42,38 @@
 * As a logged in user and not the creator of the project:
    * I want to be able to see the rewards and the option to back a project and pledge the amount I want to pledge
 
-## Backings ##
-* As a logged in user, I want to see the projects that I have backed
-* I want to be able to see how much I pledged and if I have any rewards
+Delete a Project
+* As a logged in user and creator of a project, I want to be able to delete a project of mine
 
-## Add a reward ##
+## 2. Rewards ##
 * As a logged in user, after pressing the add/edit rewards button I want to be able to add a reward
    * If I make a mistake on the add reward form I want to have error validations show up in a clear error message
 * After creating a reward I want to see it on the page
 
-## Edit a reward ##
+Edit a reward
 * As a logged in user, when editing a reward I want a clear form populated with the old form data
    * Must still have error validations
 * After editing a reward I want to see the updated changed on the page
 
-## Like/Save a Project ##
-* As a logged in user and not an owner of the project, I want to be able to like/save a project to view later
+Delete a Reward
+* As a logged in user and creator of a project, I want to be able to delete a reward on a project
 
-## Remove Like/Saved Project ##
+## 3. Backings ##
+* As a logged in user, I want to see the projects that I have backed
+* I want to be able to see how much I pledged and if I have any rewards
+
+Back a Project
+* As a logged in user and not the creator of a project, I want to be able to back a project I haven't backed yet
+
+Delete a Backing
+* As a logged in user, I want to be able to remove a backing
+
+## 4. Like/Save a Project ##
+* As a logged in user and not an owner of the project, I want to be able to like/save a project to view later
+* As a logged in user I want to be able to see the projects I have saved
+Remove Like/Saved Project
 * As a logged in user and not an owner of the project, I want to be able to remove a liked/saved project
 
-## Delete a Project ##
-* As a logged in user and creator of a project, I want to be able to delete a project of mine
-
-## Delete a Reward ##
-* As a logged in user and creator of a project, I want to be able to delete a reward on a project
 
 ## Future Features##
 * As a logged in user I want to be able to search for projects:
